@@ -5,4 +5,7 @@
    Then I moved on to the exploratory data analysis, where I did a univariate analysis on each features in the dataset, except for the target feature.
 2. What the Metrics Indicated about Model Performance
    The model is more precise for 'Good'-quality wines as it is shown in the classification report, it caught most of them correctly, while the average quality wine came second,and the best and bad quality wine, the model did not perform well on them, that is it could not learn their patterns, as they were few
-3. 
+4. Business Recommendations & Value
+This model provides actionable insights that can directly impact production consistency and profitability.
+Implement as a Digital QC Tool:
+Since the model excels at identifying "Good" wine (84% recall), it can be used on the production line. By feeding the chemical properties of a new batch into the model, you can get an instant prediction of its quality. This allows you to flag batches that may not meet t
