@@ -1,0 +1,8 @@
+# Model Interpretation and Business Impact Report
+
+1. Data Cleaning To Model Deployment
+   To start with, the data cleaning is to check for inconsistencies in the datasets, and I handled it well by checking for missing values and duplicated data
+   Then I moved on to the exploratory data analysis, where I did a univariate analysis on each features in the dataset, except for the target feature.
+2. What the Metrics Indicated about Model Performance
+   The model is more precise for 'Good'-quality wines as it is shown in the classification report, it caught most of them correctly, while the average quality wine came second,and the best and bad quality wine, the model did not perform well on them, that is it could not learn their patterns, as they were few
+3. 
